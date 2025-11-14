@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+
+# Java / Build
+/target/
+/.gradle/
+/build/
+*.log
+hs_err_pid*
+
+
+# IDEs
+/.idea/
+*.iml
+/.vscode/
+
+
+# Runtime DB
+pizzas.db
